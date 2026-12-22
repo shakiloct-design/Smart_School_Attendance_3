@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart School Attendance</string>
+    <string name="offline_note">100% offline • Encrypted on device</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Smart School Attendance</string>
+    <string name="dashboard_subtitle">Offline Register &amp; Biometric Attendance</string>
+    <string name="menu_add_class">Add Class</string>
+    <string name="menu_add_class_desc">Create, edit, archive, or remove classes</string>
+    <string name="menu_add_student">Add Student</string>
+    <string name="menu_add_student_desc">Enroll face photo, Aadhaar card &amp; role</string>
+    <string name="menu_mark_attendance">Mark Attendance</string>
+    <string name="menu_mark_attendance_desc">Face scan, manual fallback &amp; fee deposit</string>
+    <string name="menu_export_attendance">Export Attendance</string>
+    <string name="menu_export_attendance_desc">Excel (.xlsx), PDF, WhatsApp &amp; local save</string>
+    <string name="menu_reports_settings">Reports &amp; Settings</string>
+    <string name="menu_reports_settings_desc">History, fee totals, backup, theme &amp; Hindi</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Restore</string>
+    <string name="retake">Retake</string>
+    <string name="capture">Capture</string>
+    <string name="retry">Retry</string>
+    <string name="close">Close</string>
+    <string name="confirm">Confirm</string>
+    <string name="search">Search students by name…</string>
+    <string name="select_class">Select Class</string>
+    <string name="no_classes_hint">Add a class first to begin.</string>
+
+    <!-- Permissions -->
+    <string name="camera_rationale_title">Camera Access Needed</string>
+    <string name="camera_rationale_body">Smart School Attendance uses the camera only on your device to capture student photos, Aadhaar cards, and match faces for attendance. Photos are encrypted locally and never uploaded.</string>
+    <string name="camera_grant">Allow Camera</string>
+    <string name="camera_open_settings">Open Settings</string>
+    <string name="camera_unavailable">No usable camera found on this device. You can still use manual attendance.</string>
+
+    <!-- Classes -->
+    <string name="class_name_label">Class Name (e.g., Class 7-A)</string>
+    <string name="class_duplicate_error">A class with this name already exists.</string>
+    <string name="class_required_error">Please enter a class name.</string>
+    <string name="show_archived">Show archived classes</string>
+
+    <!-- Students -->
+    <string name="student_name_label">Student Full Name</string>
+    <string name="student_designation_label">Designation</string>
+    <string name="student_photo_label">Student Face Photo</string>
+    <string name="aadhaar_front_label">Aadhaar Card (Front)</string>
+    <string name="aadhaar_back_label">Aadhaar Card (Back)</string>
+    <string name="privacy_aadhaar_note">Stored with AES-256-GCM encryption inside private app storage. Never shown in exports.</string>
+    <string name="student_duplicate_error">A student with this name already exists in the selected class.</string>
+    <string name="student_saved">Student enrolled securely.</string>
+    <string name="delete_aadhaar_only">Remove Aadhaar Images</string>
+
+    <!-- Designations -->
+    <string name="des_monitor">Monitor</string>
+    <string name="des_student">Student</string>
+    <string name="des_head_boy">Head Boy</string>
+    <string name="des_head_girl">Head Girl</string>
+
+    <!-- Attendance -->
+    <string name="start_face_attendance">Start Face Attendance</string>
+    <string name="mark_all_absent">Mark All Absent</string>
+    <string name="save_attendance">Save Attendance</string>
+    <string name="fee_deposit_label">Fee Deposit (₹)</string>
+    <string name="status_present">Present (P)</string>
+    <string name="status_absent">Absent (A)</string>
+    <string name="status_half_or_holiday">Half/Holiday (H)</string>
+    <string name="status_leave">Leave (L)</string>
+    <string name="face_no_face">No face detected. Center one student face in the frame.</string>
+    <string name="face_multiple">Multiple faces detected. Show only one student at a time.</string>
+    <string name="face_not_matched">Face not recognized. Try again or use manual attendance.</string>
+    <string name="face_duplicate">Already marked Present for this date.</string>
+    <string name="face_marked_present">Marked Present (P)</string>
+    <string name="manual_fallback">Manual Attendance</string>
+    <string name="attendance_saved">Attendance &amp; fees saved.</string>
+
+    <!-- Export -->
+    <string name="export_xlsx">Export Excel (.xlsx)</string>
+    <string name="export_pdf">Export PDF Report</string>
+    <string name="share_whatsapp">Share on WhatsApp</string>
+    <string name="share_sheet">Share</string>
+    <string name="save_to_device">Save Locally</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed. Opening Android Share sheet.</string>
+
+    <!-- Reports & Settings -->
+    <string name="tab_reports">Reports</string>
+    <string name="tab_settings">Settings</string>
+    <string name="theme_mode">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_label">App Language</string>
+    <string name="half_day_rule">Count “H” as 0.5 Present (Half-Day)</string>
+    <string name="backup_data">Encrypted Backup</string>
+    <string name="restore_data">Restore Backup</string>
+    <string name="wipe_aadhaar_all">Delete All Aadhaar Images</string>
+    <string name="wipe_all_data">Erase All Local Data</string>
+</resources>

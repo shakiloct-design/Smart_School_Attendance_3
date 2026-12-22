@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्मार्ट स्कूल उपस्थिति</string>
+    <string name="offline_note">100% ऑफ़लाइन • डिवाइस पर एन्क्रिप्टेड</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">स्मार्ट स्कूल उपस्थिति</string>
+    <string name="dashboard_subtitle">ऑफ़लाइन रजिस्टर एवं बायोमेट्रिक उपस्थिति</string>
+    <string name="menu_add_class">कक्षा जोड़ें</string>
+    <string name="menu_add_class_desc">कक्षा बनाएं, संपादित करें, संग्रहीत या हटाएं</string>
+    <string name="menu_add_student">छात्र जोड़ें</string>
+    <string name="menu_add_student_desc">फोटो, आधार कार्ड एवं पदनाम दर्ज करें</string>
+    <string name="menu_mark_attendance">उपस्थिति दर्ज करें</string>
+    <string name="menu_mark_attendance_desc">फेस स्कैन, मैन्युअल विकल्प एवं शुल्क जमा</string>
+    <string name="menu_export_attendance">उपस्थिति निर्यात करें</string>
+    <string name="menu_export_attendance_desc">Excel (.xlsx), PDF, WhatsApp एवं सेव</string>
+    <string name="menu_reports_settings">रिपोर्ट और सेटिंग्स</string>
+    <string name="menu_reports_settings_desc">इतिहास, शुल्क सारांश, बैकअप, थीम व भाषा</string>
+
+    <!-- Common -->
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="archive">आर्काइव</string>
+    <string name="unarchive">पुनर्स्थापित</string>
+    <string name="retake">फिर से लें</string>
+    <string name="capture">कैप्चर करें</string>
+    <string name="retry">पुनः प्रयास</string>
+    <string name="close">बंद करें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="search">नाम से छात्र खोजें…</string>
+    <string name="select_class">कक्षा चुनें</string>
+    <string name="no_classes_hint">शुरू करने के लिए पहले एक कक्षा जोड़ें।</string>
+
+    <!-- Permissions -->
+    <string name="camera_rationale_title">कैमरा अनुमति आवश्यक</string>
+    <string name="camera_rationale_body">यह ऐप केवल आपके डिवाइस पर छात्र फोटो, आधार कार्ड और फेस उपस्थिति स्कैन के लिए कैमरे का उपयोग करता है। फोटो स्थानीय रूप से एन्क्रिप्ट होकर सुरक्षित रहते हैं।</string>
+    <string name="camera_grant">कैमरा अनुमति दें</string>
+    <string name="camera_open_settings">सेटिंग्स खोलें</string>
+    <string name="camera_unavailable">इस डिवाइस पर कैमरा उपलब्ध नहीं है। आप मैन्युअल उपस्थिति दर्ज कर सकते हैं।</string>
+
+    <!-- Classes -->
+    <string name="class_name_label">कक्षा का नाम (उदा. Class 7-A)</string>
+    <string name="class_duplicate_error">इस नाम की कक्षा पहले से मौजूद है।</string>
+    <string name="class_required_error">कृपया कक्षा का नाम दर्ज करें।</string>
+    <string name="show_archived">संग्रहीत कक्षाएं दिखाएं</string>
+
+    <!-- Students -->
+    <string name="student_name_label">छात्र का पूरा नाम</string>
+    <string name="student_designation_label">पदनाम</string>
+    <string name="student_photo_label">छात्र की फोटो</string>
+    <string name="aadhaar_front_label">आधार कार्ड (आगे)</string>
+    <string name="aadhaar_back_label">आधार कार्ड (पीछे)</string>
+    <string name="privacy_aadhaar_note">AES-256-GCM एन्क्रिप्शन के साथ निजी स्टोरेज में सुरक्षित। निर्यात में कभी नहीं दिखता।</string>
+    <string name="student_duplicate_error">इस कक्षा में इस नाम का छात्र पहले से दर्ज है।</string>
+    <string name="student_saved">छात्र सफलतापूर्वक सहेजा गया।</string>
+    <string name="delete_aadhaar_only">आधार छवियां हटाएं</string>
+
+    <!-- Designations -->
+    <string name="des_monitor">मॉनिटर</string>
+    <string name="des_student">छात्र</string>
+    <string name="des_head_boy">हेड बॉय</string>
+    <string name="des_head_girl">हेड गर्ल</string>
+
+    <!-- Attendance -->
+    <string name="start_face_attendance">फेस उपस्थिति शुरू करें</string>
+    <string name="mark_all_absent">सभी अनुपस्थित</string>
+    <string name="save_attendance">उपस्थिति सहेजें</string>
+    <string name="fee_deposit_label">शुल्क जमा (₹)</string>
+    <string name="status_present">उपस्थित (P)</string>
+    <string name="status_absent">अनुपस्थित (A)</string>
+    <string name="status_half_or_holiday">आधा/अवकाश (H)</string>
+    <string name="status_leave">छुट्टी (L)</string>
+    <string name="face_no_face">चेहरा नहीं मिला। एक छात्र का चेहरा फ्रेम में रखें।</string>
+    <string name="face_multiple">एक से अधिक चेहरे मिले। एक बार में केवल एक छात्र दिखाएं।</string>
+    <string name="face_not_matched">चेहरा मेल नहीं खाया। फिर प्रयास करें या मैन्युअल चुनें।</string>
+    <string name="face_duplicate">आज की उपस्थिति पहले ही दर्ज है।</string>
+    <string name="face_marked_present">उपस्थित (P) दर्ज</string>
+    <string name="manual_fallback">मैन्युअल उपस्थिति</string>
+    <string name="attendance_saved">उपस्थिति और शुल्क सहेजा गया।</string>
+
+    <!-- Export -->
+    <string name="export_xlsx">Excel (.xlsx) निर्यात</string>
+    <string name="export_pdf">PDF रिपोर्ट निर्यात</string>
+    <string name="share_whatsapp">WhatsApp पर साझा करें</string>
+    <string name="share_sheet">साझा करें</string>
+    <string name="save_to_device">डिवाइस में सहेजें</string>
+    <string name="whatsapp_not_installed">WhatsApp इंस्टॉल नहीं है। शेयर शीट खोली जा रही है।</string>
+
+    <!-- Reports & Settings -->
+    <string name="tab_reports">रिपोर्ट</string>
+    <string name="tab_settings">सेटिंग्स</string>
+    <string name="theme_mode">थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="language_label">ऐप की भाषा</string>
+    <string name="half_day_rule">“H” को 0.5 उपस्थिति (हाफ-डे) गिनें</string>
+    <string name="backup_data">एन्क्रिप्टेड बैकअप</string>
+    <string name="restore_data">बैकअप पुनर्स्थापित करें</string>
+    <string name="wipe_aadhaar_all">सभी आधार छवियां हटाएं</string>
+    <string name="wipe_all_data">सभी स्थानीय डेटा हटाएं</string>
+</resources>
