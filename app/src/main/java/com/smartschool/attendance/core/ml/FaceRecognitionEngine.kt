@@ -62,7 +62,7 @@ class FaceRecognitionEngine @Inject constructor(
 
         try {
             val image = InputImage.fromBitmap(workingBitmap, 0)
-            suspendCancellableCoroutine { cont ->
+            suspendCancellableCoroutine<FaceDetectionOutcome> { cont ->
                 detector.process(image)
                     .addOnSuccessListener { faces ->
                         if (!cont.isActive) return@addOnSuccessListener
